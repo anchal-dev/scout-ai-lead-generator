@@ -192,7 +192,7 @@ npm run build
 # Start production server (after build)
 npm run start
 ```
-
+Live Link: [https://ai-lead-genertaor-platform-scout-ai.vercel.app/](url)
 ---
 
 ## Security Notes
